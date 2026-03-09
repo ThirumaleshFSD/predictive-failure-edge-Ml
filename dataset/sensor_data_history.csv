@@ -1,0 +1,5 @@
+voltage,temperature,vibration,current,email,device_id,timestamp,prediction,health_score
+2.1,75.5,0.95,4.5,sirisampadha939184@gmail.com,TEST_FAIL_SIMULATOR,1773034584721,1,0.0
+2.1,75.5,0.95,4.5,sirisampadha939184@gmail.com,TEST_FAIL_SIMULATOR,1773037300664,1,0.0
+2.1,75.5,0.95,4.5,sirisampadha939184@gmail.com,TEST_FAIL_SIMULATOR,1773037709359,1,0.0
+2.1,75.5,0.95,4.5,sirisampadha939184@gmail.com,TEST_FAIL_SIMULATOR,1773037759906,1,0.0
